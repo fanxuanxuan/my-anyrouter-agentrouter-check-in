@@ -1,0 +1,435 @@
+第一波：today at 12:20PM 执行了3h6m28s
+##***group***Run uv run wave_runner.py
+***36;1muv run wave_runner.py***0m
+shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '***0***'"
+##***endgroup***
+==================================================
+🌊 AnyRouter 防风控随机签到 — 上午场 ☀️ (波次 1)
+🕐 当前 UTC 时间：2026-03-16 04:20:32
+📋 总账号数：14，本波分配：7 个（随机种子日期：2026-03-16）
+⏱  账号间随机延迟范围：15~40 分钟
+==================================================
+
+────────────────────────────────────────
+👉 ***1/7*** 正在签到：fanxuanxuan-谷歌账号
+────────────────────────────────────────
+***SYSTEM*** AnyRouter.top multi-account auto check-in script started (using Playwright)
+***TIME*** Execution time: 2026-03-16 04:20:33
+***INFO*** Loaded 1 custom provider(s) from PROVIDERS environment variable
+***INFO*** Loaded 3 provider configuration(s)
+***INFO*** Found 1 account configurations
+
+***PROCESSING*** Starting to process fanxuanxuan-谷歌账号
+***INFO*** fanxuanxuan-谷歌账号: Using provider "哈基米API" (https://api.gemai.cc)
+***INFO*** fanxuanxuan-谷歌账号: Bypass WAF not required, using user cookies directly
+:money: Current balance: $1240.91, Used: $110.09
+***NETWORK*** fanxuanxuan-谷歌账号: Executing check-in
+***RESPONSE*** fanxuanxuan-谷歌账号: Response status code 200
+***SUCCESS*** fanxuanxuan-谷歌账号: Check-in successful!
+***NOTIFY*** Balance changes detected, will send notification
+***TIME*** Execution time: 2026-03-16 04:20:34
+
+***CHECK-IN*** fanxuanxuan-谷歌账号
+  ━━━━━━━━━━━━━━━━━━━━
+  📍 签到前
+     💵 余额: $1240.91  |  📊 累计消耗: $110.09
+  📍 签到后
+     💵 余额: $1290.91  |  📊 累计消耗: $110.09
+  ━━━━━━━━━━━━━━━━━━━━
+  🎁 签到获得: +$50.00
+  📈 余额变化: +$50.00
+
+***STATS*** Check-in result statistics:
+***SUCCESS*** Success: 1/1
+***FAIL*** Failed: 0/1
+***SUCCESS*** All accounts check-in successful!
+
+✅ 账号「fanxuanxuan-谷歌账号」签到完成
+
+⏳ 防风控随机等待 36 分 31 秒……
+
+────────────────────────────────────────
+👉 ***2/7*** 正在签到：fanxuanxuan
+────────────────────────────────────────
+***SYSTEM*** AnyRouter.top multi-account auto check-in script started (using Playwright)
+***TIME*** Execution time: 2026-03-16 04:57:06
+***INFO*** Loaded 1 custom provider(s) from PROVIDERS environment variable
+***INFO*** Loaded 3 provider configuration(s)
+***INFO*** Found 1 account configurations
+
+***PROCESSING*** Starting to process fanxuanxuan
+***INFO*** fanxuanxuan: Using provider "anyrouter" (https://anyrouter.top)
+***PROCESSING*** fanxuanxuan: Starting browser to get WAF cookies...
+***PROCESSING*** fanxuanxuan: Access login page to get initial cookies...
+***INFO*** fanxuanxuan: Got 3 WAF cookies
+***SUCCESS*** fanxuanxuan: Successfully got all WAF cookies
+:money: Current balance: $1149.21, Used: $0.79
+***NETWORK*** fanxuanxuan: Executing check-in
+***RESPONSE*** fanxuanxuan: Response status code 200
+***SUCCESS*** fanxuanxuan: Check-in successful!
+***NOTIFY*** Balance changes detected, will send notification
+***TIME*** Execution time: 2026-03-16 04:57:12
+
+***CHECK-IN*** fanxuanxuan
+  ━━━━━━━━━━━━━━━━━━━━
+  📍 签到前
+     💵 余额: $1149.21  |  📊 累计消耗: $0.79
+  📍 签到后
+     💵 余额: $1174.21  |  📊 累计消耗: $0.79
+  ━━━━━━━━━━━━━━━━━━━━
+  🎁 签到获得: +$25.00
+  📈 余额变化: +$25.00
+
+***STATS*** Check-in result statistics:
+***SUCCESS*** Success: 1/1
+***FAIL*** Failed: 0/1
+***SUCCESS*** All accounts check-in successful!
+
+✅ 账号「fanxuanxuan」签到完成
+
+⏳ 防风控随机等待 23 分 21 秒……
+
+────────────────────────────────────────
+👉 ***3/7*** 正在签到：904747748-鼓惑狼
+────────────────────────────────────────
+***SYSTEM*** AnyRouter.top multi-account auto check-in script started (using Playwright)
+***TIME*** Execution time: 2026-03-16 05:20:34
+***INFO*** Loaded 1 custom provider(s) from PROVIDERS environment variable
+***INFO*** Loaded 3 provider configuration(s)
+***INFO*** Found 1 account configurations
+
+***PROCESSING*** Starting to process 904747748-鼓惑狼
+***INFO*** 904747748-鼓惑狼: Using provider "哈基米API" (https://api.gemai.cc)
+***INFO*** 904747748-鼓惑狼: Bypass WAF not required, using user cookies directly
+:money: Current balance: $750.0, Used: $0.0
+***NETWORK*** 904747748-鼓惑狼: Executing check-in
+***RESPONSE*** 904747748-鼓惑狼: Response status code 200
+***SUCCESS*** 904747748-鼓惑狼: Check-in successful!
+***NOTIFY*** Balance changes detected, will send notification
+***TIME*** Execution time: 2026-03-16 05:20:34
+
+***CHECK-IN*** 904747748-鼓惑狼
+  ━━━━━━━━━━━━━━━━━━━━
+  📍 签到前
+     💵 余额: $750.00  |  📊 累计消耗: $0.00
+  📍 签到后
+     💵 余额: $800.00  |  📊 累计消耗: $0.00
+  ━━━━━━━━━━━━━━━━━━━━
+  🎁 签到获得: +$50.00
+  📈 余额变化: +$50.00
+
+***STATS*** Check-in result statistics:
+***SUCCESS*** Success: 1/1
+***FAIL*** Failed: 0/1
+***SUCCESS*** All accounts check-in successful!
+
+✅ 账号「904747748-鼓惑狼」签到完成
+
+⏳ 防风控随机等待 39 分 19 秒……
+
+────────────────────────────────────────
+👉 ***4/7*** 正在签到：99223414-逍遥萱
+────────────────────────────────────────
+***SYSTEM*** AnyRouter.top multi-account auto check-in script started (using Playwright)
+***TIME*** Execution time: 2026-03-16 05:59:54
+***INFO*** Loaded 1 custom provider(s) from PROVIDERS environment variable
+***INFO*** Loaded 3 provider configuration(s)
+***INFO*** Found 1 account configurations
+
+***PROCESSING*** Starting to process 99223414-逍遥萱
+***INFO*** 99223414-逍遥萱: Using provider "哈基米API" (https://api.gemai.cc)
+***INFO*** 99223414-逍遥萱: Bypass WAF not required, using user cookies directly
+:money: Current balance: $750.0, Used: $0.0
+***NETWORK*** 99223414-逍遥萱: Executing check-in
+***RESPONSE*** 99223414-逍遥萱: Response status code 200
+***SUCCESS*** 99223414-逍遥萱: Check-in successful!
+***INFO*** No balance changes detected
+***INFO*** All accounts successful and no balance changes detected, notification skipped
+✅ 账号「99223414-逍遥萱」签到完成
+
+⏳ 防风控随机等待 23 分 48 秒……
+
+────────────────────────────────────────
+👉 ***5/7*** 正在签到：github-good286@163.com
+────────────────────────────────────────
+***SYSTEM*** AnyRouter.top multi-account auto check-in script started (using Playwright)
+***TIME*** Execution time: 2026-03-16 06:23:43
+***INFO*** Loaded 1 custom provider(s) from PROVIDERS environment variable
+***INFO*** Loaded 3 provider configuration(s)
+***INFO*** Found 1 account configurations
+
+***PROCESSING*** Starting to process github-good286@163.com
+***INFO*** github-good286@163.com: Using provider "agentrouter" (https://agentrouter.org)
+***PROCESSING*** github-good286@163.com: Starting browser to get WAF cookies...
+***PROCESSING*** github-good286@163.com: Access login page to get initial cookies...
+***INFO*** github-good286@163.com: Got 1 WAF cookies
+***SUCCESS*** github-good286@163.com: Successfully got all WAF cookies
+Failed to get user info: Expecting value: line 1 column 1 (char 0)...
+***INFO*** github-good286@163.com: Check-in completed automatically (triggered by user info request)
+***INFO*** All accounts successful and no balance changes detected, notification skipped
+✅ 账号「github-good286@163.com」签到完成
+
+⏳ 防风控随机等待 26 分 52 秒……
+
+────────────────────────────────────────
+👉 ***6/7*** 正在签到：306609382-邹怡吟
+────────────────────────────────────────
+***SYSTEM*** AnyRouter.top multi-account auto check-in script started (using Playwright)
+***TIME*** Execution time: 2026-03-16 06:50:47
+***INFO*** Loaded 1 custom provider(s) from PROVIDERS environment variable
+***INFO*** Loaded 3 provider configuration(s)
+***INFO*** Found 1 account configurations
+
+***PROCESSING*** Starting to process 306609382-邹怡吟
+***INFO*** 306609382-邹怡吟: Using provider "哈基米API" (https://api.gemai.cc)
+***INFO*** 306609382-邹怡吟: Bypass WAF not required, using user cookies directly
+:money: Current balance: $747.71, Used: $2.29
+***NETWORK*** 306609382-邹怡吟: Executing check-in
+***RESPONSE*** 306609382-邹怡吟: Response status code 200
+***SUCCESS*** 306609382-邹怡吟: Check-in successful!
+***NOTIFY*** Balance changes detected, will send notification
+***TIME*** Execution time: 2026-03-16 06:50:47
+
+***CHECK-IN*** 306609382-邹怡吟
+  ━━━━━━━━━━━━━━━━━━━━
+  📍 签到前
+     💵 余额: $747.71  |  📊 累计消耗: $2.29
+  📍 签到后
+     💵 余额: $797.71  |  📊 累计消耗: $2.29
+  ━━━━━━━━━━━━━━━━━━━━
+  🎁 签到获得: +$50.00
+  📈 余额变化: +$50.00
+
+***STATS*** Check-in result statistics:
+***SUCCESS*** Success: 1/1
+***FAIL*** Failed: 0/1
+***SUCCESS*** All accounts check-in successful!
+
+✅ 账号「306609382-邹怡吟」签到完成
+
+⏳ 防风控随机等待 35 分 34 秒……
+
+────────────────────────────────────────
+👉 ***7/7*** 正在签到：fxx99223414-谷歌账号
+────────────────────────────────────────
+***SYSTEM*** AnyRouter.top multi-account auto check-in script started (using Playwright)
+***TIME*** Execution time: 2026-03-16 07:26:22
+***INFO*** Loaded 1 custom provider(s) from PROVIDERS environment variable
+***INFO*** Loaded 3 provider configuration(s)
+***INFO*** Found 1 account configurations
+
+***PROCESSING*** Starting to process fxx99223414-谷歌账号
+***INFO*** fxx99223414-谷歌账号: Using provider "哈基米API" (https://api.gemai.cc)
+***INFO*** fxx99223414-谷歌账号: Bypass WAF not required, using user cookies directly
+:money: Current balance: $750.0, Used: $0.0
+***NETWORK*** fxx99223414-谷歌账号: Executing check-in
+***RESPONSE*** fxx99223414-谷歌账号: Response status code 200
+***SUCCESS*** fxx99223414-谷歌账号: Check-in successful!
+***NOTIFY*** Balance changes detected, will send notification
+***TIME*** Execution time: 2026-03-16 07:26:23
+
+***CHECK-IN*** fxx99223414-谷歌账号
+  ━━━━━━━━━━━━━━━━━━━━
+  📍 签到前
+     💵 余额: $750.00  |  📊 累计消耗: $0.00
+  📍 签到后
+     💵 余额: $800.00  |  📊 累计消耗: $0.00
+  ━━━━━━━━━━━━━━━━━━━━
+  🎁 签到获得: +$50.00
+  📈 余额变化: +$50.00
+
+***STATS*** Check-in result statistics:
+***SUCCESS*** Success: 1/1
+***FAIL*** Failed: 0/1
+***SUCCESS*** All accounts check-in successful!
+
+✅ 账号「fxx99223414-谷歌账号」签到完成
+
+==================================================
+🏁 本波次签到结束 | 成功：7 | 失败：0
+==================================================
+
+
+第二波：today at 4:36PM 执行了2h33m45s
+##***group***Run uv run wave_runner.py
+***36;1muv run wave_runner.py***0m
+shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '***0***'"
+##***endgroup***
+==================================================
+🌊 AnyRouter 防风控随机签到 — 下午场 🌇 (波次 2)
+🕐 当前 UTC 时间：2026-03-16 08:37:08
+📋 总账号数：14，本波分配：7 个（随机种子日期：2026-03-16）
+⏱  账号间随机延迟范围：15~40 分钟
+==================================================
+────────────────────────────────────────
+👉 ***1/7*** 正在签到：chenshiqi1995-谷歌账号
+────────────────────────────────────────
+***SYSTEM*** AnyRouter.top multi-account auto check-in script started (using Playwright)
+***TIME*** Execution time: 2026-03-16 08:37:09
+***INFO*** Loaded 1 custom provider(s) from PROVIDERS environment variable
+***INFO*** Loaded 3 provider configuration(s)
+***INFO*** Found 1 account configurations
+***PROCESSING*** Starting to process chenshiqi1995-谷歌账号
+***INFO*** chenshiqi1995-谷歌账号: Using provider "哈基米API" (https://api.gemai.cc)
+***INFO*** chenshiqi1995-谷歌账号: Bypass WAF not required, using user cookies directly
+:money: Current balance: $750.0, Used: $0.0
+***NETWORK*** chenshiqi1995-谷歌账号: Executing check-in
+***RESPONSE*** chenshiqi1995-谷歌账号: Response status code 200
+***SUCCESS*** chenshiqi1995-谷歌账号: Check-in successful!
+***INFO*** No balance changes detected
+***INFO*** All accounts successful and no balance changes detected, notification skipped
+✅ 账号「chenshiqi1995-谷歌账号」签到完成
+⏳ 防风控随机等待 26 分 17 秒……
+────────────────────────────────────────
+👉 ***2/7*** 正在签到：github-fanxuanxuan@163.com
+────────────────────────────────────────
+***SYSTEM*** AnyRouter.top multi-account auto check-in script started (using Playwright)
+***TIME*** Execution time: 2026-03-16 09:03:27
+***INFO*** Loaded 1 custom provider(s) from PROVIDERS environment variable
+***INFO*** Loaded 3 provider configuration(s)
+***INFO*** Found 1 account configurations
+***PROCESSING*** Starting to process github-fanxuanxuan@163.com
+***INFO*** github-fanxuanxuan@163.com: Using provider "agentrouter" (https://agentrouter.org)
+***PROCESSING*** github-fanxuanxuan@163.com: Starting browser to get WAF cookies...
+***PROCESSING*** github-fanxuanxuan@163.com: Access login page to get initial cookies...
+***INFO*** github-fanxuanxuan@163.com: Got 1 WAF cookies
+***SUCCESS*** github-fanxuanxuan@163.com: Successfully got all WAF cookies
+Failed to get user info: Expecting value: line 1 column 1 (char 0)...
+***INFO*** github-fanxuanxuan@163.com: Check-in completed automatically (triggered by user info request)
+***INFO*** All accounts successful and no balance changes detected, notification skipped
+✅ 账号「github-fanxuanxuan@163.com」签到完成
+⏳ 防风控随机等待 18 分 39 秒……
+────────────────────────────────────────
+👉 ***3/7*** 正在签到：943822683-邹大姐
+────────────────────────────────────────
+***SYSTEM*** AnyRouter.top multi-account auto check-in script started (using Playwright)
+***TIME*** Execution time: 2026-03-16 09:22:16
+***INFO*** Loaded 1 custom provider(s) from PROVIDERS environment variable
+***INFO*** Loaded 3 provider configuration(s)
+***INFO*** Found 1 account configurations
+***PROCESSING*** Starting to process 943822683-邹大姐
+***INFO*** 943822683-邹大姐: Using provider "哈基米API" (https://api.gemai.cc)
+***INFO*** 943822683-邹大姐: Bypass WAF not required, using user cookies directly
+:money: Current balance: $750.0, Used: $0.0
+***NETWORK*** 943822683-邹大姐: Executing check-in
+***RESPONSE*** 943822683-邹大姐: Response status code 200
+***SUCCESS*** 943822683-邹大姐: Check-in successful!
+***INFO*** No balance changes detected
+***INFO*** All accounts successful and no balance changes detected, notification skipped
+✅ 账号「943822683-邹大姐」签到完成
+⏳ 防风控随机等待 35 分 52 秒……
+────────────────────────────────────────
+👉 ***4/7*** 正在签到：2406718458-小一轮小号
+────────────────────────────────────────
+***SYSTEM*** AnyRouter.top multi-account auto check-in script started (using Playwright)
+***TIME*** Execution time: 2026-03-16 09:58:08
+***INFO*** Loaded 1 custom provider(s) from PROVIDERS environment variable
+***INFO*** Loaded 3 provider configuration(s)
+***INFO*** Found 1 account configurations
+***PROCESSING*** Starting to process 2406718458-小一轮小号
+***INFO*** 2406718458-小一轮小号: Using provider "哈基米API" (https://api.gemai.cc)
+***INFO*** 2406718458-小一轮小号: Bypass WAF not required, using user cookies directly
+:money: Current balance: $700.0, Used: $0.0
+***NETWORK*** 2406718458-小一轮小号: Executing check-in
+***RESPONSE*** 2406718458-小一轮小号: Response status code 200
+***SUCCESS*** 2406718458-小一轮小号: Check-in successful!
+***NOTIFY*** Balance changes detected, will send notification
+***TIME*** Execution time: 2026-03-16 09:58:09
+***CHECK-IN*** 2406718458-小一轮小号
+  ━━━━━━━━━━━━━━━━━━━━
+  📍 签到前
+     💵 余额: $700.00  |  📊 累计消耗: $0.00
+  📍 签到后
+     💵 余额: $750.00  |  📊 累计消耗: $0.00
+  ━━━━━━━━━━━━━━━━━━━━
+  🎁 签到获得: +$50.00
+  📈 余额变化: +$50.00
+***STATS*** Check-in result statistics:
+***SUCCESS*** Success: 1/1
+***FAIL*** Failed: 0/1
+***SUCCESS*** All accounts check-in successful!
+
+✅ 账号「2406718458-小一轮小号」签到完成
+⏳ 防风控随机等待 26 分 10 秒……
+────────────────────────────────────────
+👉 ***5/7*** 正在签到：849983569-小一轮
+────────────────────────────────────────
+***SYSTEM*** AnyRouter.top multi-account auto check-in script started (using Playwright)
+***TIME*** Execution time: 2026-03-16 10:24:20
+***INFO*** Loaded 1 custom provider(s) from PROVIDERS environment variable
+***INFO*** Loaded 3 provider configuration(s)
+***INFO*** Found 1 account configurations
+***PROCESSING*** Starting to process 849983569-小一轮
+***INFO*** 849983569-小一轮: Using provider "哈基米API" (https://api.gemai.cc)
+***INFO*** 849983569-小一轮: Bypass WAF not required, using user cookies directly
+:money: Current balance: $700.0, Used: $0.0
+***NETWORK*** 849983569-小一轮: Executing check-in
+***RESPONSE*** 849983569-小一轮: Response status code 200
+***SUCCESS*** 849983569-小一轮: Check-in successful!
+***INFO*** No balance changes detected
+***INFO*** All accounts successful and no balance changes detected, notification skipped
+✅ 账号「849983569-小一轮」签到完成
+⏳ 防风控随机等待 28 分 26 秒……
+────────────────────────────────────────
+👉 ***6/7*** 正在签到：1780704970-龙丽
+────────────────────────────────────────
+***SYSTEM*** AnyRouter.top multi-account auto check-in script started (using Playwright)
+***TIME*** Execution time: 2026-03-16 10:52:47
+***INFO*** Loaded 1 custom provider(s) from PROVIDERS environment variable
+***INFO*** Loaded 3 provider configuration(s)
+***INFO*** Found 1 account configurations
+
+***PROCESSING*** Starting to process 1780704970-龙丽
+***INFO*** 1780704970-龙丽: Using provider "哈基米API" (https://api.gemai.cc)
+***INFO*** 1780704970-龙丽: Bypass WAF not required, using user cookies directly
+:money: Current balance: $700.0, Used: $0.0
+***NETWORK*** 1780704970-龙丽: Executing check-in
+***RESPONSE*** 1780704970-龙丽: Response status code 200
+***SUCCESS*** 1780704970-龙丽: Check-in successful!
+***INFO*** No balance changes detected
+***INFO*** All accounts successful and no balance changes detected, notification skipped
+✅ 账号「1780704970-龙丽」签到完成
+
+⏳ 防风控随机等待 17 分 20 秒……
+
+────────────────────────────────────────
+👉 ***7/7*** 正在签到：907932478-范大哥
+────────────────────────────────────────
+***SYSTEM*** AnyRouter.top multi-account auto check-in script started (using Playwright)
+***TIME*** Execution time: 2026-03-16 11:10:08
+***INFO*** Loaded 1 custom provider(s) from PROVIDERS environment variable
+***INFO*** Loaded 3 provider configuration(s)
+***INFO*** Found 1 account configurations
+
+***PROCESSING*** Starting to process 907932478-范大哥
+***INFO*** 907932478-范大哥: Using provider "哈基米API" (https://api.gemai.cc)
+***INFO*** 907932478-范大哥: Bypass WAF not required, using user cookies directly
+:money: Current balance: $750.0, Used: $0.0
+***NETWORK*** 907932478-范大哥: Executing check-in
+***RESPONSE*** 907932478-范大哥: Response status code 200
+***SUCCESS*** 907932478-范大哥: Check-in successful!
+***NOTIFY*** Balance changes detected, will send notification
+***TIME*** Execution time: 2026-03-16 11:10:09
+
+***CHECK-IN*** 907932478-范大哥
+  ━━━━━━━━━━━━━━━━━━━━
+  📍 签到前
+     💵 余额: $750.00  |  📊 累计消耗: $0.00
+  📍 签到后
+     💵 余额: $800.00  |  📊 累计消耗: $0.00
+  ━━━━━━━━━━━━━━━━━━━━
+  🎁 签到获得: +$50.00
+  📈 余额变化: +$50.00
+
+***STATS*** Check-in result statistics:
+***SUCCESS*** Success: 1/1
+***FAIL*** Failed: 0/1
+***SUCCESS*** All accounts check-in successful!
+***Email***: Message push failed! Reason: Email configuration not set
+***PushPlus***: Message push successful!
+***NOTIFY*** Notification sent due to failures or balance changes
+✅ 账号「907932478-范大哥」签到完成
+
+==================================================
+🏁 本波次签到结束 | 成功：7 | 失败：0
+==================================================
