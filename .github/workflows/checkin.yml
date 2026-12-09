@@ -4,8 +4,8 @@ on:
   schedule:
     # 上午波：北京时间 08:00 启动 (UTC 00:00)
     - cron: '0 0 * * *'
-    # 下午波：北京时间 12:30 启动 (UTC 04:30)
-    - cron: '30 4 * * *'
+    # 下午波：北京时间 10:30 启动 (UTC 02:30)
+    - cron: '30 2 * * *'
   workflow_dispatch:
     inputs:
       wave:
