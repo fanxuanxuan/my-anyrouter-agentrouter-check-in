@@ -2,8 +2,8 @@ name: AnyRouter 防风控随机签到
 
 on:
   schedule:
-    # 上午波：北京时间 09:27 启动 (UTC 01:27)
-    - cron: '27 1 * * *'
+    # 上午波：北京时间 09:23 启动 (UTC 01:23)
+    - cron: '23 1 * * *'
     # 下午波：北京时间 10:53 启动 (UTC 02:53)
     - cron: '53 2 * * *'
   workflow_dispatch:
