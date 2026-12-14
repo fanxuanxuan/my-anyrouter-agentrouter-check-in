@@ -2,14 +2,16 @@ name: AnyRouter 防风控随机签到
 
 on:
   schedule:
-    # 上午波：北京时间 09:23 启动 (UTC 01:23)
+    # 改这里的时间即可调整定时执行时间，无需修改其他文件。
+    # 波次按"当天第几次执行"自动决定：第一次 → 第一波，第二次 → 第二波。
+    # 第一波：北京时间 09:23 启动 (UTC 01:23)
     - cron: '23 1 * * *'
-    # 下午波：北京时间 10:53 启动 (UTC 02:53)
+    # 第二波：北京时间 10:53 启动 (UTC 02:53)
     - cron: '53 2 * * *'
   workflow_dispatch:
     inputs:
       wave:
-        description: '手动选择执行波次（1=上午波前半账号，2=下午波后半账号）'
+        description: '手动选择执行波次（1=第一波前半账号，2=第二波后半账号）'
         required: true
         default: '1'
         type: choice
@@ -21,6 +23,10 @@ jobs:
   checkin:
     runs-on: windows-2025
     environment: production
+    # 串行执行：两次定时触发不会同时运行，避免都读到"今天还没跑过"而重复执行同一波
+    concurrency:
+      group: checkin
+      cancel-in-progress: false
     env:
       PYTHONIOENCODING: utf-8
     steps:
@@ -82,12 +88,19 @@ jobs:
         restore-keys: |
           balance-hash-
 
+    - name: 恢复当天签到进度
+      uses: actions/cache/restore@v4
+      with:
+        path: checkin_state.json
+        key: checkin-state-${{ github.run_id }}
+        restore-keys: |
+          checkin-state-
+
     - name: 随机分波签到
       env:
-        # 手动触发时由用户通过下拉框选择波次（1 或 2）
-        # 定时触发时该值为空，wave_runner.py 改用 WAVE_SCHEDULE 判断
+        # 手动触发时由用户通过下拉框选择波次（1 或 2），不受进度限制；
+        # 定时触发时该值为空，wave_runner.py 按"当天第几次执行"自动决定波次。
         WAVE_INPUT: ${{ github.event.inputs.wave }}
-        WAVE_SCHEDULE: ${{ github.event.schedule }}
         ANYROUTER_ACCOUNTS: ${{ secrets.ANYROUTER_ACCOUNTS }}
         PROVIDERS: ${{ secrets.PROVIDERS }}
         DINGDING_WEBHOOK: ${{ secrets.DINGDING_WEBHOOK }}
@@ -115,3 +128,11 @@ jobs:
       run: |
         echo "签到任务执行完成"
         echo "时间: $(Get-Date)"
+
+    - name: 保存当天签到进度
+      if: always()
+      continue-on-error: true
+      uses: actions/cache/save@v4
+      with:
+        path: checkin_state.json
+        key: checkin-state-${{ github.run_id }}
